@@ -1,0 +1,134 @@
+[
+  {
+    "id": "art-01",
+    "title": "Florian Bufón",
+    "category": "illustration",
+    "categoryLabel": "ILUSTRACIÓN",
+    "image": "https://ykegugeoowktyjvnslme.supabase.co/storage/v1/object/public/zap872-hash's%20Org/bufon_Florian.png",
+    "alt": "FlorianOC",
+    "description": "Este espacio sirve para presentar una ilustración o diseño. Añade aquí una breve descripción de la pieza y su contexto.",
+    "details": "Técnica: digital. Año: 20XX.",
+    "tags": [
+      "ILUSTRACIÓN",
+      "TRABAJO PERSONAL"
+    ]
+  },
+  {
+    "id": "art-02",
+    "title": "MiziSua",
+    "category": "illustration",
+    "categoryLabel": "ILUSTRACIÓN",
+    "image": "https://ykegugeoowktyjvnslme.supabase.co/storage/v1/object/public/zap872-hash's%20Org/Miizisua2.png",
+    "alt": "MiziSua",
+    "description": "Este espacio sirve para presentar una ilustración o diseño. Añade aquí una breve descripción de la pieza y su contexto.",
+    "details": "Técnica: digital. Año: 20XX.",
+    "tags": [
+      "ILUSTRACIÓN",
+      "TRABAJO PERSONAL"
+    ]
+  },
+  {
+    "id": "art-03",
+    "title": "Prision of abbadon",
+    "category": "concept",
+    "categoryLabel": "ARTE CONCEPTUAL",
+    "image": "https://ykegugeoowktyjvnslme.supabase.co/storage/v1/object/public/zap872-hash's%20Org/Baculo.png",
+    "alt": "PrisionofAbaddon",
+    "description": "Este espacio sirve para presentar una ilustración o diseño. Añade aquí una breve descripción de la pieza y su contexto.",
+    "details": "Técnica: digital. Año: 20XX.",
+    "tags": [
+      "ARTE CONCEPTUAL",
+      "TRABAJO PERSONAL"
+    ]
+  },
+  {
+    "id": "art-04",
+    "title": "My Clemantis",
+    "category": "illustration",
+    "categoryLabel": "ILUSTRACIÓN",
+    "image": "https://ykegugeoowktyjvnslme.supabase.co/storage/v1/object/public/zap872-hash's%20Org/MiziSuafnl.png",
+    "alt": "Clemantis4",
+    "description": "Este espacio sirve para presentar una ilustración o diseño. Añade aquí una breve descripción de la pieza y su contexto.",
+    "details": "Técnica: digital. Año: 20XX.",
+    "tags": [
+      "ILUSTRACIÓN",
+      "TRABAJO PERSONAL"
+    ]
+  },
+  {
+    "id": "art-05",
+    "title": "Amelia Lyndon",
+    "category": "concept",
+    "categoryLabel": "ARTE CONCEPTUAL",
+    "image": "https://ykegugeoowktyjvnslme.supabase.co/storage/v1/object/public/zap872-hash's%20Org/amelia%20lyndon.png",
+    "alt": "Imagen provisional de la obra 5",
+    "description": "Este espacio sirve para presentar una ilustración o diseño. Añade aquí una breve descripción de la pieza y su contexto.",
+    "details": "Técnica: digital. Año: 20XX.",
+    "tags": [
+      "ARTE CONCEPTUAL",
+      "TRABAJO PERSONAL",
+      "OC"
+    ]
+  },
+  {
+    "id": "art-06",
+    "title": "Nina The killer",
+    "category": "illustration",
+    "categoryLabel": "ILUSTRACIÓN",
+    "image": "https://ykegugeoowktyjvnslme.supabase.co/storage/v1/object/public/zap872-hash's%20Org/Nina_Ilus.png",
+    "alt": "Imagen provisional de la obra 6",
+    "description": "Este espacio sirve para presentar una ilustración o diseño. Añade aquí una breve descripción de la pieza y su contexto.",
+    "details": "Técnica: digital. Año: 20XX.",
+    "tags": [
+      "ILUSTRACIÓN",
+      "COMISIÓN"
+    ]
+  },
+  {
+    "id": "wip-01",
+    "title": "Ivy",
+    "category": "wip",
+    "categoryLabel": "WIP",
+    "image": "https://ykegugeoowktyjvnslme.supabase.co/storage/v1/object/public/zap872-hash's%20Org/Ivy.png",
+    "alt": "Marcador de posición para un trabajo en proceso",
+    "description": "Este espacio está destinado a una ilustración o diseño que todavía se encuentra en desarrollo.",
+    "details": "Puedes añadir una breve nota sobre lo que estás explorando o trabajando.",
+    "tags": [
+      "WIP",
+      "ARTE CONCEPTUAL"
+    ],
+    "placeholder": true
+  },
+  {
+    "id": "wip-02",
+    "title": "Elena y FLores",
+    "category": "wip",
+    "categoryLabel": "WIP",
+    "image": "https://ykegugeoowktyjvnslme.supabase.co/storage/v1/object/public/zap872-hash's%20Org/elenawflores_wip.png",
+    "alt": "Marcador de posición para un trabajo en proceso",
+    "description": "Un espacio para compartir bocetos, pruebas de color, estudios o avances de un proyecto.",
+    "details": "La imagen y la descripción se pueden cambiar desde data/wip.json.",
+    "tags": [
+      "WIP",
+      "BOCETO",
+      "ILUSTRACIÓN"
+    
+    ],
+    "placeholder": true
+  },
+  {
+    "id": "wip-03",
+    "title": "Joseph Joestar",
+    "category": "wip",
+    "categoryLabel": "WIP",
+    "image": "https://ykegugeoowktyjvnslme.supabase.co/storage/v1/object/public/zap872-hash's%20Org/JoJO.png",
+    "alt": "Marcador de posición para un trabajo en proceso",
+    "description": "Un tercer espacio para mostrar trabajo que aún no está terminado.",
+    "details": "Al hacer clic en la tarjeta se abre una ventana superpuesta con más información.",
+    "tags": [
+      "WIP",
+      "EN DESARROLLO"
+    ],
+    "placeholder": true
+  }
+]
