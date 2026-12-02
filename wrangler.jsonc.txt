@@ -1,0 +1,7 @@
+{
+  "name": "portafolio",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./archivo_reminiscencias_web3forms_corregido/archivo_de_reminiscencias/archivo_reminiscencias_project"
+  }
+}
