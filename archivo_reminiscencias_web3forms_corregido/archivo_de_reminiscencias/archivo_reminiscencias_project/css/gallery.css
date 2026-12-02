@@ -1,0 +1,26 @@
+.filter-bar{display:flex;flex-wrap:wrap;gap:7px;padding:0 20px 15px}
+.filter-bar button{
+  cursor:pointer;background:rgba(9,7,12,.72);color:#d5cbd7;
+  border:1px solid rgba(132,91,145,.62);padding:6px 10px;font-size:9px;letter-spacing:.5px;
+}
+.filter-bar button:hover,.filter-bar button.active{background:rgba(93,47,107,.58);border-color:#b4d83e;color:#fff;box-shadow:inset 0 -2px 0 rgba(180,216,62,.65)}
+.art-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:0 20px}
+.art-card{
+  padding:0;text-align:left;color:white;background:rgba(13,10,16,.76);
+  border:1px solid rgba(132,91,145,.57);cursor:pointer;transition:.2s;
+  box-shadow:4px 5px 0 rgba(0,0,0,.3);backdrop-filter:blur(4px);
+}
+.art-card:nth-child(3n+1){transform:rotate(-.45deg)}
+.art-card:nth-child(3n+2){transform:translateY(5px) rotate(.35deg);border-color:rgba(134,165,43,.34)}
+.art-card:hover{transform:translateY(-4px) rotate(0);border-color:#b4d83e;background:rgba(37,25,42,.9);box-shadow:5px 8px 0 rgba(0,0,0,.38)}
+.art-card img{display:block;width:100%;aspect-ratio:1.2;object-fit:cover;background:#09070b;filter:contrast(1.04) saturate(.82)}
+.art-info{display:block;padding:9px 10px 11px}
+.art-info strong{display:block;font:17px var(--display);color:#eee4ed}
+.art-info span{display:block;color:#c5dc62;font-size:8px;margin-top:3px}
+@media(max-width:650px){.art-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:390px){.art-grid{grid-template-columns:1fr}}
+
+/* Las tarjetas WIP comparten la cuadrícula y el modal de la galería. */
+.art-card[data-category="wip"] .art-info strong{color:var(--green-bright)}
+.filter-bar button[data-filter="wip"]{border-color:rgba(180,216,62,.55)}
+.filter-bar button[data-filter="wip"].active{background:rgba(85,106,24,.28);border-color:var(--green-bright);color:var(--green-bright)}
