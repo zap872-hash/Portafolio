@@ -1,12 +1,11 @@
 [
   {
     "id": "oc-01",
-    "name": "PERSONAJE 01",
+    "name": "Ophelia la bruja",
     "story": "RELATOS DESCONOCIDOS",
-    "image": "assets/oc-placeholder-1.svg",
-    "alt": "Imagen provisional del personaje 1",
-    "description": "Esta ficha es un espacio provisional para presentar uno de tus personajes originales. Aquí podrás añadir su historia, personalidad, papel dentro de la narración y detalles de diseño.",
-    "details": "Sustituye esta imagen y el texto por la información real de tu personaje.",
+    "image": "https://ykegugeoowktyjvnslme.supabase.co/storage/v1/object/public/zap872-hash's%20Org/OPHELIA.png",
+    "alt": "Ophelia",
+    "description": "Hace mucho tiempo, una antigua leyenda sobre el corazón de las brujas desató una terrible persecución contra ellas. Se decía que quien lograra poseer el corazón de una bruja vería cumplido cualquier deseo. No era un corazón común: tenía una apariencia inhumana, semejante a un cristal puro, cuya naturaleza parecía estar más allá de lo terrenal.",
     "tags": [
       "PERSONAJE",
       "DISEÑO",
@@ -15,12 +14,10 @@
   },
   {
     "id": "oc-02",
-    "name": "PERSONAJE 02",
+    "name": "Elena la elegida",
     "story": "RELATOS DESCONOCIDOS",
-    "image": "assets/oc-placeholder-2.svg",
-    "alt": "Imagen provisional del personaje 2",
-    "description": "Esta ficha es un espacio provisional para presentar uno de tus personajes originales. Aquí podrás añadir su historia, personalidad, papel dentro de la narración y detalles de diseño.",
-    "details": "Sustituye esta imagen y el texto por la información real de tu personaje.",
+    "image": "https://ykegugeoowktyjvnslme.supabase.co/storage/v1/object/public/zap872-hash's%20Org/ELENA.png",
+    "description": "Cuando las profecías se alzan, nadie puede desobedecer su voluntad. El tercer hijo del linaje sería quien los conduciría hacia la grandeza. Pero ¿qué ocurriría si aquel niño naciera junto a otra mitad, una corrompida por el mundo y la carne?",
     "tags": [
       "PERSONAJE",
       "DISEÑO",
@@ -29,12 +26,10 @@
   },
   {
     "id": "oc-03",
-    "name": "PERSONAJE 03",
+    "name": "Helga la profana",
     "story": "RELATOS DESCONOCIDOS",
-    "image": "assets/oc-placeholder-3.svg",
-    "alt": "Imagen provisional del personaje 3",
-    "description": "Esta ficha es un espacio provisional para presentar uno de tus personajes originales. Aquí podrás añadir su historia, personalidad, papel dentro de la narración y detalles de diseño.",
-    "details": "Sustituye esta imagen y el texto por la información real de tu personaje.",
+    "image": "https://ykegugeoowktyjvnslme.supabase.co/storage/v1/object/public/zap872-hash's%20Org/HELGA.png",
+    "description": "El lamento de los profanos se eleva en busca de perdón. Pero aquel que abraza su propia naturaleza se alza por encima de los bramidos que claman al cielo por salvación. Si el profano se enorgullece de su impureza, ¿qué dios podría salvarlo? La profana no implora por redención, ni codicia los cielos que le han sido negados. Hay una luz que contempla desde lejos, una presencia ante la cual hasta su orgullo parece guardar silencio. No pretende arrebatarle su santidad; le basta con preguntarse si alguna vez aquellos ojos podrían posarse sobre ella sin buscar condena.",
     "tags": [
       "PERSONAJE",
       "DISEÑO",
@@ -43,12 +38,10 @@
   },
   {
     "id": "oc-04",
-    "name": "PERSONAJE 04",
+    "name": "Amelia la Santa",
     "story": "RELATOS DESCONOCIDOS",
-    "image": "assets/oc-placeholder-4.svg",
-    "alt": "Imagen provisional del personaje 4",
-    "description": "Esta ficha es un espacio provisional para presentar uno de tus personajes originales. Aquí podrás añadir su historia, personalidad, papel dentro de la narración y detalles de diseño.",
-    "details": "Sustituye esta imagen y el texto por la información real de tu personaje.",
+    "image": "https://ykegugeoowktyjvnslme.supabase.co/storage/v1/object/public/zap872-hash's%20Org/AMELIA.png",
+    "description": "Bendita entre los cielos, su existencia es un reflejo de la gracia divina. Allí donde posa su mirada, florece la esperanza; allí donde extiende sus manos, hasta el más afligido encuentra consuelo. Su pureza es un faro para los perdidos, una promesa de salvación para quienes aún conservan la fe. Pero incluso la luz más sagrada puede desconocer aquello que la contempla desde las sombras. ¿Acaso toda plegaria que llega a sus oídos debe ser respondida con una bendición?",
     "tags": [
       "PERSONAJE",
       "DISEÑO",

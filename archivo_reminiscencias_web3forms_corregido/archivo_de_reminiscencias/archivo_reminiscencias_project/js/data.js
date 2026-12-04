@@ -31,16 +31,12 @@
     applySiteData: async () => {
       const site = await getJSON("data/site.json");
       const brandName = document.querySelector(".brand span");
-      const brandLogo = document.querySelector(".brand img");
       const bannerImage = document.querySelector("[data-banner-image]");
 
       if (brandName && site.siteName) {
         brandName.textContent = site.siteName;
       }
 
-      if (brandLogo && site.logo) {
-        brandLogo.src = site.logo;
-      }
 
       if (bannerImage && site.banner) {
         bannerImage.onerror = () => {
